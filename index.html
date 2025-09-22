@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Manga – Tek Tek Alt Alta</title>
+  <style>
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      background:#0e0e0e;
+      display:flex; justify-content:center;
+      font-family: Arial, sans-serif;
+      padding:16px;
+    }
+    .page {
+      width:210mm; background:#f7f7f7; box-shadow:0 0 40px rgba(0,0,0,.5);
+      padding:10mm; display:flex; flex-direction:column; gap:10mm;
+    }
+    .panel {
+      border:2.5px solid #0f0f0f;
+      background:#fff;
+      box-shadow:0 6px 0 #0f0f0f;
+    }
+    .panel img {
+      width:100%; height:auto; display:block;
+      filter: grayscale(100%) contrast(130%) brightness(96%);
+    }
+
+    @media print {
+      body { background:#fff; padding:0; }
+      .page { box-shadow:none; padding:0; width:100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <figure class="panel"><img src="assets/1.png" alt="panel"/></figure><figure class="panel"><img src="assets/2.png" alt="panel"/></figure><figure class="panel"><img src="assets/3.png" alt="panel"/></figure><figure class="panel"><img src="assets/4.png" alt="panel"/></figure><figure class="panel"><img src="assets/5.png" alt="panel"/></figure><figure class="panel"><img src="assets/6.png" alt="panel"/></figure><figure class="panel"><img src="assets/7.png" alt="panel"/></figure><figure class="panel"><img src="assets/8.png" alt="panel"/></figure>
+  </div>
+</body>
+</html>
